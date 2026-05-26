@@ -1,0 +1,21 @@
+# Secrets — NEVER commit
+client_secret*.json
+.gspread_token.json
+*.token.json
+
+# Local raw data (not for git — large + private chat content)
+raw/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# macOS
+.DS_Store
+
+# Editor / IDE
+.idea/
+.vscode/
+*.swp
